@@ -1,0 +1,8 @@
+{
+  "name": "Apunte Interactivo Judaísmo (T1–T22)",
+  "short_name": "Judaísmo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1b4b8a"
+}
